@@ -15,6 +15,16 @@ directory.
 docker build -t <image-name> ./services/<service-directory>
 ```
 
+## Configuration
+
+Copy `services/<service-directory>/.env.template` to `.env` in the same
+directory and fill in the paths. For the `data` service they are relative to
+`DATA_DIR`:
+
+* `RAW_SUBDIR` - directory with the fields of one country, e.g. `Raw/Germany`
+* `PREPROCESSED_SUBDIR` - path to the NetCDF **file** of one country, e.g.
+  `Preprocessed/Germany/merge_s2-soil-dem-weather-coords.nc`
+
 ## Running a service
 
 To run a selected service run the following command from projects main 

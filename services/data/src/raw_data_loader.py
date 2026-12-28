@@ -57,7 +57,7 @@ class RawDataLoader:
 
         if not self.data_dir.is_dir():
             raise FileNotFoundError(
-                "Data directory does not exist: {self.data_dir}"
+                f"Data directory does not exist: {self.data_dir}"
             )
         
         self.spark = spark
