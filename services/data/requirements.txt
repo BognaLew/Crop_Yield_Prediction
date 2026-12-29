@@ -1,0 +1,7 @@
+h5py
+netCDF4
+numpy
+pandas
+pyspark==3.5.5
+rasterio
+xarray
